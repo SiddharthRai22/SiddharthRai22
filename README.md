@@ -15,12 +15,8 @@
 <p align="center"><strong>Programming Languages</strong></p>
 <p align="center"><picture><img src="https://skillicons.dev/icons?i=python,js,java&amp;theme=dark" height="48" alt="Python, JavaScript, Java"></picture></p>
 
-<table align="center"><tr><td colspan="2" align="center"><strong>Full-Stack Development</strong></td></tr><tr>
-<td align="center">
-<picture><img src="https://skillicons.dev/icons?i=html,css,tailwind,react&amp;theme=dark" height="48" alt="HTML5, CSS3, Tailwind CSS, React.js"></picture></td>
-<td align="center">
-<picture><img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" height="48" alt="Node.js, Express.js"></picture></td>
-</tr></table>
+<p align="center"><strong>Full-Stack Development</strong></p>
+<p align="center"><picture><img src="https://skillicons.dev/icons?i=html,css,tailwind,react&amp;theme=dark" height="48" alt="HTML5, CSS3, Tailwind CSS, React.js"></picture>&nbsp;&nbsp;&nbsp;&nbsp;<picture><img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" height="48" alt="Node.js, Express.js"></picture></p>
 
 <p align="center"><strong>AI &amp; Agentic AI</strong></p>
 <p align="center"><img src="https://img.shields.io/badge/LLMs-1a1a2e?style=for-the-badge" height="32" alt="LLMs"> <img src="https://img.shields.io/badge/LangChain-1a1a2e?style=for-the-badge&amp;logo=chainlink&amp;logoColor=b5a0ff" height="32" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-1a1a2e?style=for-the-badge" height="32" alt="LangGraph"> <img src="https://img.shields.io/badge/AI%20Agents-1a1a2e?style=for-the-badge" height="32" alt="AI Agents"> <img src="https://img.shields.io/badge/RAG-1a1a2e?style=for-the-badge" height="32" alt="RAG"> <img src="https://img.shields.io/badge/Prompt%20Engineering-1a1a2e?style=for-the-badge" height="32" alt="Prompt Engineering"></p>
@@ -44,4 +40,4 @@
 
 <picture><img src="assets/label-dev-quote-light.svg" width="100%" alt="💬 Dev Quote of the Day"></picture>
 
-<p align="center"><picture><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;border=true&amp;backgroundColor=fbf6ee&amp;quoteColor=22201c&amp;authorColor=514b42&amp;symbolColor=ef735d" width="100%" alt="A random developer quote with its author's name"></picture></p>
+<p align="center"><picture><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=light&amp;border=true&amp;backgroundColor=fbf6ee&amp;quoteColor=22201c&amp;authorColor=514b42&amp;symbolColor=ef735d" width="100%" alt="A random developer quote with its author's name"></picture><br><img src="assets/quote-bottom-border.svg" width="100%" height="8" alt=""></p>
