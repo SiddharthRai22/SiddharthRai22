@@ -40,4 +40,4 @@
 
 <picture><img src="assets/label-dev-quote-light.svg" width="100%" alt="💬 Dev Quote of the Day"></picture>
 
-<p align="center"><picture><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=light&amp;border=true&amp;backgroundColor=fbf6ee&amp;quoteColor=22201c&amp;authorColor=514b42&amp;symbolColor=ef735d" width="100%" alt="A random developer quote with its author's name"></picture><br><img src="assets/quote-bottom-border.svg" width="100%" height="8" alt=""></p>
+<p align="center"><picture><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=light&amp;border=true&amp;backgroundColor=fbf6ee&amp;quoteColor=22201c&amp;authorColor=514b42&amp;symbolColor=ef735d" width="100%" alt="A random developer quote with its author's name"></picture></p>
